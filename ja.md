@@ -24,7 +24,7 @@ END_DEF_TD(SampleSubFunction)
 テストダブルの定義は、ソースファイル(.c)に実装します。
 各部分で使用する、使用できるマクロは、それぞれ以下を参照してください。
 
-[定義の開始と終了](https://github.com/CountrySideEngineer/TestDoubleFramework/wiki/BEGIN_AND_END_DEF)
+[定義の開始と終了](https://github.com/CountrySideEngineer/TestDoubleFramework/wiki/定義の開始と終了)
 
 ## テストダブルの宣言
 

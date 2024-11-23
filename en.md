@@ -24,6 +24,20 @@ END_DEF_TD(SampleSubFunction)
 ```
 Test doubles are implemented in the source file (`.c`). The TestDoubleFramework provides macros for each part of the definition process. Refer to the sections below for the specific macros to use:
 
+[Begin and End of Definition](https://github.com/CountrySideEngineer/TestDoubleFramework/wiki/BEGIN_AND_END_DEF)
+
 ## Declaration of Test Doubles
 
 The declaration of test doubles follows the format below.
+```
+// Start declaring the test double  
+BEGIN_DEC_TD(TestDoubleFunctionName)  
+// Declare arguments (optional)  
+DEC_VAL_ARG(TestDoubleFunctionName, ArgumentType, ArgumentName)  
+// Declare the main body of the test double  
+DEC_VOID_FUNC(SampleSubFunction, TestDoubleFunctionName, ArgumentType, ArgumentName)  
+// End the test double declaration  
+END_DEC_TD(SampleSubFunction)  
+```
+The declaration of the test double is implemented in the header file (.h).
+See below for the available macros to be used in each part, respectively.
